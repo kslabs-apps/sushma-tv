@@ -1,0 +1,4950 @@
+{
+ "files": {
+  "tv/google-tv/src/androidTest/java/com/ks/tvlauncher/HomeIntentTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/MainActivity.kt": [
+     "MainActivity"
+    ]
+   },
+   "module": "root",
+   "package": "com.ks.tvlauncher",
+   "source_set": "androidTest",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 17,
+     "name": "HomeIntentTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/AppContainer.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppArtwork.kt": [
+     "AppArtworkFetcher",
+     "AppArtworkKeyer"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppsRepository.kt": [
+     "AppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": [
+     "PinnedAppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/WallpaperSource.kt": [
+     "WallpaperSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": [
+     "ProfileRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderScheduler.kt": [
+     "ReminderScheduler"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderStore.kt": [
+     "ReminderStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "SettingsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionDataStore.kt": [
+     "SubscriptionDataStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionRepository.kt": [
+     "SubscriptionRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceInfoRepository.kt": [
+     "DeviceInfoRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceStatsRepository.kt": [
+     "DeviceStatsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/SystemStatusRepository.kt": [
+     "SystemStatusRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/TvInputRepository.kt": [
+     "TvInputRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateChecker.kt": [
+     "UpdateChecker"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateManager.kt": [
+     "UpdateManager"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateNotifier.kt": [
+     "UpdateNotifier"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateScheduler.kt": [
+     "UpdateScheduler"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateSource.kt": [
+     "GitHubUpdateSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": [
+     "UpdateStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/wallpaper/WallpaperPictureStore.kt": [
+     "WallpaperPictureStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityLocator.kt": [
+     "IpWhoIsLocator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityResolver.kt": [
+     "CityResolver"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/OpenMeteoProvider.kt": [
+     "OpenMeteoProvider"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": [
+     "WeatherRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DailyWork.kt": [
+     "DailyWork",
+     "DailyWorkPlan"
+    ]
+   },
+   "module": "root",
+   "package": "com.ks.tvlauncher",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 52,
+     "name": "AppContainer",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/AppContainer.kt": [
+     "AppContainer"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/language/AppLanguage.kt": [
+     "AppLanguage"
+    ]
+   },
+   "module": "root",
+   "package": "com.ks.tvlauncher",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 12,
+     "name": "KsApplication",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/MainActivity.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/language/AppLanguage.kt": [
+     "AppLanguage"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppArtworkImage.kt": [
+     "LocalAppImageLoader"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeScreen.kt": [
+     "HomeActions",
+     "HomeScreen"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeViewModel.kt": [
+     "HomeViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": [
+     "KsTheme"
+    ]
+   },
+   "module": "root",
+   "package": "com.ks.tvlauncher",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 32,
+     "name": "MainActivity",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppArtwork.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 20,
+     "name": "AppArtwork",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 27,
+     "name": "artwork",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 30,
+     "name": "AppArtworkKeyer",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 39,
+     "name": "AppArtworkFetcher",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppListCache.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppListCodec.kt": [
+     "AppListCodec"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 14,
+     "name": "AppListCache",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppsRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppListCache.kt": [
+     "AppListCache"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 38,
+     "name": "AppsRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/PinnedApps.kt": [
+     "PinnedApps"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 21,
+     "name": "PinnedAppsRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/WallpaperSource.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppArtwork.kt": [
+     "artwork"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 15,
+     "name": "Wallpaper",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 26,
+     "name": "WallpaperSource",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/language/AppLanguage.kt": {
+   "deps": {},
+   "module": "data.language",
+   "package": "com.ks.tvlauncher.data.language",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 22,
+     "name": "AppLanguage",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ProfileNames.kt": [
+     "ProfileNames"
+    ]
+   },
+   "module": "data.profile",
+   "package": "com.ks.tvlauncher.data.profile",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 20,
+     "name": "Profile",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 30,
+     "name": "ProfileRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderNotifier.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/MainActivity.kt": [
+     "MainActivity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/RenewalReminders.kt": [
+     "DueReminder",
+     "RenewalReminders"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/util/DateTimeFormats.kt": [
+     "DateTimeFormats"
+    ]
+   },
+   "module": "data.reminders",
+   "package": "com.ks.tvlauncher.data.reminders",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 22,
+     "name": "ReminderNotifier",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderScheduler.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/RenewalReminderWorker.kt": [
+     "RenewalReminderWorker"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "SettingsRepository"
+    ]
+   },
+   "module": "data.reminders",
+   "package": "com.ks.tvlauncher.data.reminders",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 18,
+     "name": "ReminderScheduler",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderStore.kt": {
+   "deps": {},
+   "module": "data.reminders",
+   "package": "com.ks.tvlauncher.data.reminders",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 17,
+     "name": "ReminderStore",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/RenewalReminderWorker.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderNotifier.kt": [
+     "ReminderNotifier"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/RenewalReminders.kt": [
+     "RenewalReminders"
+    ]
+   },
+   "module": "data.reminders",
+   "package": "com.ks.tvlauncher.data.reminders",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 16,
+     "name": "RenewalReminderWorker",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AnimationSpeed.kt": [
+     "AnimationSpeed"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/RenewalReminders.kt": [
+     "RenewalReminders"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode",
+     "Wallpapers"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCity",
+     "WeatherCityMode"
+    ]
+   },
+   "module": "data.settings",
+   "package": "com.ks.tvlauncher.data.settings",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 29,
+     "name": "GlassIntensity",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 31,
+     "name": "LauncherSettings",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 63,
+     "name": "SettingsRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionDataStore.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "Subscription"
+    ]
+   },
+   "module": "data.subscriptions",
+   "package": "com.ks.tvlauncher.data.subscriptions",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 28,
+     "name": "SubscriptionDataStore",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionDataStore.kt": [
+     "SubscriptionDataStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "Subscription"
+    ]
+   },
+   "module": "data.subscriptions",
+   "package": "com.ks.tvlauncher.data.subscriptions",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 10,
+     "name": "SubscriptionRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceInfoRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DeviceNames.kt": [
+     "DeviceNames"
+    ]
+   },
+   "module": "data.system",
+   "package": "com.ks.tvlauncher.data.system",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 18,
+     "name": "DeviceInfo",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 29,
+     "name": "DeviceInfoRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceStatsRepository.kt": {
+   "deps": {},
+   "module": "data.system",
+   "package": "com.ks.tvlauncher.data.system",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 24,
+     "name": "StorageBreakdown",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 27,
+     "name": "DeviceStats",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 40,
+     "name": "DeviceStatsRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/SystemStatusRepository.kt": {
+   "deps": {},
+   "module": "data.system",
+   "package": "com.ks.tvlauncher.data.system",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 26,
+     "name": "NetworkKind",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 29,
+     "name": "NetworkStatus",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 36,
+     "name": "BluetoothStatus",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 48,
+     "name": "SystemStatusRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/TvInputRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/TvInputs.kt": [
+     "InputConnection",
+     "InputKind",
+     "TvInput",
+     "TvInputSource",
+     "TvInputs"
+    ]
+   },
+   "module": "data.system",
+   "package": "com.ks.tvlauncher.data.system",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 26,
+     "name": "TvInputRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateChecker.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateSource.kt": [
+     "RateLimitedException",
+     "UpdateSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": [
+     "UpdateStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "AppUpdates",
+     "ReleaseInfo"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 8,
+     "name": "CheckResult",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 20,
+     "name": "UpdateChecker",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateManager.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateChecker.kt": [
+     "CheckResult",
+     "UpdateChecker"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateNotifier.kt": [
+     "UpdateNotifier"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateSource.kt": [
+     "GitHubUpdateSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": [
+     "UpdateStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "AppUpdates",
+     "ReleaseInfo",
+     "UpdateVerdict"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 43,
+     "name": "UpdateState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 58,
+     "name": "UpdateFailure",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 65,
+     "name": "UpdateManager",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateNotifier.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/MainActivity.kt": [
+     "MainActivity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderNotifier.kt": [
+     "ReminderNotifier"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "AppUpdates",
+     "ReleaseInfo"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 19,
+     "name": "UpdateNotifier",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateScheduler.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 21,
+     "name": "UpdateScheduler",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 54,
+     "name": "UpdateCheckWorker",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateSource.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "AppUpdates",
+     "ReleaseInfo"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 20,
+     "name": "UpdateSource",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 30,
+     "name": "RateLimitedException",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 37,
+     "name": "GitHubUpdateSource",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "ReleaseInfo"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 25,
+     "name": "UpdateStore",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/wallpaper/WallpaperPictureStore.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "Wallpapers"
+    ]
+   },
+   "module": "data.wallpaper",
+   "package": "com.ks.tvlauncher.data.wallpaper",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 30,
+     "name": "WallpaperPictureStore",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityLocator.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 14,
+     "name": "CityLocator",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 24,
+     "name": "IpWhoIsLocator",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityResolver.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "LauncherSettings"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityLocator.kt": [
+     "CityLocator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity",
+     "WeatherCityMode"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 29,
+     "name": "ResolvedCity",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 37,
+     "name": "CityResolver",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/OpenMeteoProvider.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherProvider.kt": [
+     "CurrentWeather",
+     "WeatherProvider"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 20,
+     "name": "OpenMeteoProvider",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherProvider.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 9,
+     "name": "CurrentWeather",
+     "private": false
+    },
+    {
+     "kind": "interface",
+     "line": 16,
+     "name": "WeatherProvider",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherProvider.kt": [
+     "CurrentWeather",
+     "WeatherProvider"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 25,
+     "name": "WeatherState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 44,
+     "name": "WeatherRepository",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AnimationSpeed.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 11,
+     "name": "AnimationSpeed",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppFilter.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 4,
+     "name": "AppFilter",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 4,
+     "name": "AppCategory",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "AppInfo",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppListCodec.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 12,
+     "name": "AppListCodec",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "ReleaseInfo",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 20,
+     "name": "UpdateVerdict",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 23,
+     "name": "AppUpdates",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ByteFormatter.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "UsageLevel",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 12,
+     "name": "ByteFormatter",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DailyWork.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 4,
+     "name": "DailyWork",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 13,
+     "name": "DailyWorkPlan",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DeviceNames.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 3,
+     "name": "DeviceNames",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Greeting.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "GreetingPeriod",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 21,
+     "name": "Greeting",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 9,
+     "name": "Money",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/PinnedApps.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 4,
+     "name": "PinnedApps",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ProfileNames.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 4,
+     "name": "ProfileNames",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/RenewalReminders.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": [
+     "SubscriptionCalculator"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "DueReminder",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 12,
+     "name": "ReminderPlan",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 25,
+     "name": "RenewalReminders",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 5,
+     "name": "BillingCycle",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 14,
+     "name": "Subscription",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 10,
+     "name": "NextRenewal",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 13,
+     "name": "SubscriptionSummary",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 22,
+     "name": "SubscriptionCalculator",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCsv.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": [
+     "SubscriptionCalculator"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 9,
+     "name": "SubscriptionCsv",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/TvInputs.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 4,
+     "name": "InputKind",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "InputConnection",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 10,
+     "name": "TvInputSource",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 22,
+     "name": "TvInput",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 30,
+     "name": "TvInputs",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 4,
+     "name": "WallpaperMode",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "WallpaperDim",
+     "private": false
+    },
+    {
+     "kind": "interface",
+     "line": 10,
+     "name": "WallpaperImage",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 19,
+     "name": "Wallpapers",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": {
+   "deps": {},
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "WeatherGroup",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "TemperatureUnit",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 10,
+     "name": "WeatherCodes",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 37,
+     "name": "WeatherCity",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 53,
+     "name": "WeatherCityMode",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppArtworkImage.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppArtwork.kt": [
+     "artwork"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ]
+   },
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 17,
+     "name": "LocalAppImageLoader",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 27,
+     "name": "AppArtworkImage",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppIntents.kt": {
+   "deps": {},
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 10,
+     "name": "AppIntents",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppMenu.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppMenuFocus.kt": [
+     "AppMenuButton",
+     "AppMenuFocus"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassDialog.kt": [
+     "GlassDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ]
+   },
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 23,
+     "name": "AppMenuState",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 40,
+     "name": "AppMenu",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppMenuFocus.kt": {
+   "deps": {},
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 4,
+     "name": "AppMenuButton",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 11,
+     "name": "AppMenuFocus",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppsDrawer.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppArtworkImage.kt": [
+     "AppArtworkImage"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppsDrawerViewModel.kt": [
+     "AppsDrawerUiState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/AppTile.kt": [
+     "AppTile"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "FocusMemory",
+     "modalFocus",
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": [
+     "GlassChip"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSearchField.kt": [
+     "GlassSearchField"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 48,
+     "name": "COLUMNS",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 59,
+     "name": "AppsDrawer",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 209,
+     "name": "labelRes",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppsDrawerViewModel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppsRepository.kt": [
+     "AppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": [
+     "PinnedAppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppFilter.kt": [
+     "AppFilter"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ]
+   },
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 26,
+     "name": "DrawerApp",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 29,
+     "name": "AppsDrawerUiState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 46,
+     "name": "AppsDrawerViewModel",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/AppTile.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens",
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 46,
+     "name": "AppTile",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/BuiltInWallpaper.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "Wallpapers"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 17,
+     "name": "Glow",
+     "private": true
+    },
+    {
+     "kind": "class",
+     "line": 19,
+     "name": "Design",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 25,
+     "name": "Designs",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 58,
+     "name": "builtInWallpaperName",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 65,
+     "name": "BuiltInWallpaper",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 70,
+     "name": "draw",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 28,
+     "name": "FOCUSED_SCALE",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 29,
+     "name": "BORDER_ALPHA",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 30,
+     "name": "GLOW_RINGS",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 46,
+     "name": "animateDpadFocus",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 95,
+     "name": "DpadFocusable",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": {
+   "deps": {},
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 13,
+     "name": "requestFocusSafely",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 22,
+     "name": "modalFocus",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 32,
+     "name": "FocusMemory",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Frost.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": [
+     "LocalGlassStyle"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 20,
+     "name": "LocalFrostState",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 31,
+     "name": "FrostSource",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 48,
+     "name": "frost",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Frost.kt": [
+     "frost"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": [
+     "LocalGlassStyle"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 23,
+     "name": "glass",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 27,
+     "name": "GlassButton",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 69,
+     "name": "GlassIconButton",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 19,
+     "name": "GlassCard",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 25,
+     "name": "GlassChip",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassDialog.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 49,
+     "name": "GlassDialog",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 21,
+     "name": "PillTone",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 29,
+     "name": "GlassPill",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSearchField.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 52,
+     "name": "GlassSearchField",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSection.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 21,
+     "name": "GlassSection",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSnackbar.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 17,
+     "name": "GlassSnackbar",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassStepper.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 37,
+     "name": "GlassStepper",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 60,
+     "name": "StepButton",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassToggle.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "animateDpadFocus"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.components",
+   "package": "com.ks.tvlauncher.ui.components",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 33,
+     "name": "GlassToggle",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterCard.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.controlcenter",
+   "package": "com.ks.tvlauncher.ui.controlcenter",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 24,
+     "name": "ControlCenterCard",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterPanel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/SystemStatusRepository.kt": [
+     "BluetoothStatus",
+     "NetworkKind",
+     "NetworkStatus"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/TvInputRepository.kt": [
+     "TvInputRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/TvInputs.kt": [
+     "TvInput"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperMode",
+     "Wallpapers"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppIntents.kt": [
+     "AppIntents"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "modalFocus",
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": [
+     "GlassChip"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSnackbar.kt": [
+     "GlassSnackbar"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterViewModel.kt": [
+     "ControlCenterViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/InputsDialog.kt": [
+     "InputsDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/SystemIntents.kt": [
+     "SystemIntents"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens",
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.controlcenter",
+   "package": "com.ks.tvlauncher.ui.controlcenter",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 69,
+     "name": "ControlCenterValues",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 80,
+     "name": "ControlCenterActions",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 89,
+     "name": "PanelWidth",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 99,
+     "name": "ControlCenterPanel",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 300,
+     "name": "TileSpec",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 308,
+     "name": "SNACKBAR_MS",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 311,
+     "name": "networkText",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 320,
+     "name": "bluetoothText",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 329,
+     "name": "StatusTile",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 345,
+     "name": "ValueRow",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 366,
+     "name": "ControlCenter",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterViewModel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/SystemStatusRepository.kt": [
+     "BluetoothStatus",
+     "NetworkStatus",
+     "SystemStatusRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/TvInputRepository.kt": [
+     "TvInputRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/TvInputs.kt": [
+     "TvInput"
+    ]
+   },
+   "module": "ui.controlcenter",
+   "package": "com.ks.tvlauncher.ui.controlcenter",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 19,
+     "name": "ControlCenterViewModel",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/InputsDialog.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/TvInputs.kt": [
+     "InputConnection",
+     "TvInput"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassDialog.kt": [
+     "GlassDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.controlcenter",
+   "package": "com.ks.tvlauncher.ui.controlcenter",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 38,
+     "name": "InputsDialog",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 87,
+     "name": "connectionText",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/SystemIntents.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppIntents.kt": [
+     "AppIntents"
+    ]
+   },
+   "module": "ui.controlcenter",
+   "package": "com.ks.tvlauncher.ui.controlcenter",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 12,
+     "name": "SystemIntents",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/AllAppsCard.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 25,
+     "name": "AllAppsCard",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeBackground.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/WallpaperSource.kt": [
+     "Wallpaper"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "Wallpapers"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/BuiltInWallpaper.kt": [
+     "BuiltInWallpaper"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": [
+     "LocalGlassStyle"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 42,
+     "name": "HomeWallpaper",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 74,
+     "name": "HomeBackground",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 132,
+     "name": "BaseGradient",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 135,
+     "name": "SMOOTH_SCALE",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 143,
+     "name": "SmoothLayer",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 160,
+     "name": "PictureImage",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 176,
+     "name": "ReadabilityOverlays",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 197,
+     "name": "PlainGlow",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 212,
+     "name": "DynamicArt",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeHero.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType",
+     "forText"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 37,
+     "name": "HomeHero",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeScreen.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceStatsRepository.kt": [
+     "DeviceStats"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperMode"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppIntents.kt": [
+     "AppIntents"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppMenu.kt": [
+     "AppMenu",
+     "AppMenuState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppsDrawer.kt": [
+     "AppsDrawer"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppsDrawerViewModel.kt": [
+     "AppsDrawerViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "FocusMemory",
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Frost.kt": [
+     "FrostSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSnackbar.kt": [
+     "GlassSnackbar"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterCard.kt": [
+     "ControlCenterCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterPanel.kt": [
+     "ControlCenter",
+     "ControlCenterActions",
+     "ControlCenterValues"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/ControlCenterViewModel.kt": [
+     "ControlCenterViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/SystemIntents.kt": [
+     "SystemIntents"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/AllAppsCard.kt": [
+     "AllAppsCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeBackground.kt": [
+     "HomeBackground",
+     "HomeWallpaper"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeHero.kt": [
+     "HomeHero"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeTopBar.kt": [
+     "HomeTopBar"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeViewModel.kt": [
+     "HomeMessage",
+     "HomeUiState",
+     "HomeViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/PinnedRow.kt": [
+     "PinnedRow"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/SubscriptionsCard.kt": [
+     "SubscriptionsCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/ProfileDialog.kt": [
+     "ProfileDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsScreen.kt": [
+     "SettingsScreen",
+     "SettingsSection"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsViewModel.kt": [
+     "SettingsViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsScreen.kt": [
+     "SubscriptionsScreen"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsViewModel.kt": [
+     "SubscriptionsUiState",
+     "SubscriptionsViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/GreetingWidget.kt": [
+     "GreetingWidget"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/MemoryStorageCard.kt": [
+     "MemoryStorageCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/MemoryStoragePanel.kt": [
+     "MemoryStoragePanel"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 79,
+     "name": "SNACKBAR_MS",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 80,
+     "name": "MENU_SETTLE_MS",
+     "private": true
+    },
+    {
+     "kind": "class",
+     "line": 83,
+     "name": "HomeActions",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 100,
+     "name": "MemoryOpener",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 103,
+     "name": "KEY_ROW",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 104,
+     "name": "KEY_WEATHER",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 105,
+     "name": "KEY_GEAR",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 106,
+     "name": "KEY_UPDATE",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 107,
+     "name": "KEY_CHIP",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 108,
+     "name": "KEY_HERO_OPEN",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 109,
+     "name": "KEY_HERO_UNPIN",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 110,
+     "name": "KEY_ALL_APPS",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 111,
+     "name": "KEY_SUBS",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 112,
+     "name": "KEY_MEMORY",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 113,
+     "name": "KEY_CC",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 116,
+     "name": "trackFocus",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 127,
+     "name": "HomeScreen",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeTopBar.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": [
+     "WeatherState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/Glass.kt": [
+     "glass"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassIconButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill",
+     "PillTone"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/WeatherPill.kt": [
+     "WeatherPill"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 39,
+     "name": "HomeTopBar",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeViewModel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppsRepository.kt": [
+     "AppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": [
+     "PinnedAppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/WallpaperSource.kt": [
+     "WallpaperSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": [
+     "Profile",
+     "ProfileRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "LauncherSettings",
+     "SettingsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionRepository.kt": [
+     "SubscriptionRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceInfoRepository.kt": [
+     "DeviceInfo",
+     "DeviceInfoRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceStatsRepository.kt": [
+     "DeviceStats",
+     "DeviceStatsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": [
+     "UpdateStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/wallpaper/WallpaperPictureStore.kt": [
+     "WallpaperPictureStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityResolver.kt": [
+     "CityResolver",
+     "ResolvedCity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": [
+     "WeatherRepository",
+     "WeatherState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "AppUpdates"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DeviceNames.kt": [
+     "DeviceNames"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Greeting.kt": [
+     "Greeting",
+     "GreetingPeriod"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/PinnedApps.kt": [
+     "PinnedApps"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ProfileNames.kt": [
+     "ProfileNames"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/HomeBackground.kt": [
+     "HomeWallpaper"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsViewModel.kt": [
+     "SubscriptionsUiState",
+     "subscriptionsState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": [
+     "VisualSettings"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/util/DateTimeFormats.kt": [
+     "DateTimeFormats"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/util/MinuteTicker.kt": [
+     "minuteTicker"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 71,
+     "name": "HomeMessage",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 76,
+     "name": "HomeUiState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 111,
+     "name": "HomeViewModel",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/PinnedRow.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppArtworkImage.kt": [
+     "AppArtworkImage"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/AppTile.kt": [
+     "AppTile"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "FocusMemory"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 39,
+     "name": "PinnedRow",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/SubscriptionsCard.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill",
+     "PillTone"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsScreen.kt": [
+     "nextRenewalLine"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsViewModel.kt": [
+     "SubscriptionsUiState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 31,
+     "name": "SubscriptionsCard",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/home/WeatherPill.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": [
+     "WeatherState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCodes",
+     "WeatherGroup"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion"
+    ]
+   },
+   "module": "ui.home",
+   "package": "com.ks.tvlauncher.ui.home",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 27,
+     "name": "WeatherPill",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 90,
+     "name": "groupIcon",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 99,
+     "name": "groupLabel",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": {
+   "deps": {},
+   "module": "ui.icons",
+   "package": "com.ks.tvlauncher.ui.icons",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 16,
+     "name": "KsIcons",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 249,
+     "name": "stroked",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 260,
+     "name": "circle",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 266,
+     "name": "roundRect",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/ProfileDialog.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": [
+     "Profile"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceInfoRepository.kt": [
+     "DeviceInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ProfileNames.kt": [
+     "ProfileNames"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": [
+     "GlassChip"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassDialog.kt": [
+     "GlassDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSearchField.kt": [
+     "GlassSearchField"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassToggle.kt": [
+     "GlassToggle"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.settings",
+   "package": "com.ks.tvlauncher.ui.settings",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 52,
+     "name": "ProfileDialog",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 259,
+     "name": "FOCUS_FIELD",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 262,
+     "name": "AutoRow",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsScreen.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/language/AppLanguage.kt": [
+     "AppLanguage"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderNotifier.kt": [
+     "ReminderNotifier"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "GlassIntensity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AnimationSpeed.kt": [
+     "AnimationSpeed"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/RenewalReminders.kt": [
+     "RenewalReminders"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCityMode"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "modalFocus",
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": [
+     "GlassChip"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSearchField.kt": [
+     "GlassSearchField"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSection.kt": [
+     "GlassSection"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassStepper.kt": [
+     "GlassStepper"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassToggle.kt": [
+     "GlassToggle"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/controlcenter/SystemIntents.kt": [
+     "SystemIntents"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/ProfileDialog.kt": [
+     "ProfileDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsViewModel.kt": [
+     "CitySearch",
+     "DetectState",
+     "SettingsUiState",
+     "SettingsViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/UpdateSettings.kt": [
+     "UpdatePreview",
+     "UpdateSettings"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/WallpaperSettings.kt": [
+     "WallpaperSettings"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType",
+     "forText"
+    ]
+   },
+   "module": "ui.settings",
+   "package": "com.ks.tvlauncher.ui.settings",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 81,
+     "name": "SettingsSection",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 84,
+     "name": "CURRENCIES",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 89,
+     "name": "ITEM_PROFILE",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 90,
+     "name": "ITEM_LANGUAGE",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 91,
+     "name": "ITEM_WEATHER",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 92,
+     "name": "ITEM_ABOUT",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 94,
+     "name": "DIALOG_SETTLE_MS",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 101,
+     "name": "SettingsScreen",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 403,
+     "name": "WeatherSettings",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 523,
+     "name": "ReminderSettings",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 596,
+     "name": "ChoiceRow",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 605,
+     "name": "ValueRow",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 629,
+     "name": "LanguageSection",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsViewModel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppsRepository.kt": [
+     "AppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": [
+     "PinnedAppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": [
+     "Profile",
+     "ProfileRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderScheduler.kt": [
+     "ReminderScheduler"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "GlassIntensity",
+     "LauncherSettings",
+     "SettingsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceInfoRepository.kt": [
+     "DeviceInfo",
+     "DeviceInfoRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateManager.kt": [
+     "UpdateManager",
+     "UpdateState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateScheduler.kt": [
+     "UpdateScheduler"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/wallpaper/WallpaperPictureStore.kt": [
+     "WallpaperPictureStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityResolver.kt": [
+     "CityResolver",
+     "ResolvedCity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": [
+     "WeatherRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "ReleaseInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCity",
+     "WeatherCityMode"
+    ]
+   },
+   "module": "ui.settings",
+   "package": "com.ks.tvlauncher.ui.settings",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "interface",
+     "line": 48,
+     "name": "CitySearch",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 57,
+     "name": "WallpaperFiles",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 68,
+     "name": "DetectState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 71,
+     "name": "SettingsUiState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 86,
+     "name": "SettingsViewModel",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/UpdateSettings.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateManager.kt": [
+     "UpdateFailure",
+     "UpdateState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassToggle.kt": [
+     "GlassToggle"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsViewModel.kt": [
+     "SettingsViewModel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.settings",
+   "package": "com.ks.tvlauncher.ui.settings",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 36,
+     "name": "UpdateSettings",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 82,
+     "name": "UpdatePreview",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 104,
+     "name": "UpdateRows",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 137,
+     "name": "statusText",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/WallpaperSettings.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "LauncherSettings"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode",
+     "Wallpapers"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/BuiltInWallpaper.kt": [
+     "BuiltInWallpaper",
+     "builtInWallpaperName"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/DpadFocus.kt": [
+     "DpadFocusable"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": [
+     "GlassChip"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsScreen.kt": [
+     "ChoiceRow",
+     "ValueRow"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/settings/SettingsViewModel.kt": [
+     "SettingsViewModel",
+     "WallpaperFiles"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ]
+   },
+   "module": "ui.settings",
+   "package": "com.ks.tvlauncher.ui.settings",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 44,
+     "name": "SwatchWidth",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 45,
+     "name": "SwatchHeight",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 53,
+     "name": "WallpaperSettings",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 158,
+     "name": "Swatch",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionDialog.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": [
+     "SubscriptionCalculator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassChip.kt": [
+     "GlassChip"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassDialog.kt": [
+     "GlassDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassSearchField.kt": [
+     "GlassSearchField"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassStepper.kt": [
+     "GlassStepper"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassToggle.kt": [
+     "GlassToggle"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/util/DateTimeFormats.kt": [
+     "DateTimeFormats"
+    ]
+   },
+   "module": "ui.subscriptions",
+   "package": "com.ks.tvlauncher.ui.subscriptions",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 40,
+     "name": "NAME_MAX",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 41,
+     "name": "TEXT_MAX",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 42,
+     "name": "STEP_MAJOR",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 43,
+     "name": "HOLD_STEP_MAJOR",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 50,
+     "name": "SubscriptionDialog",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 175,
+     "name": "DateStep",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsScreen.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": [
+     "NextRenewal",
+     "SubscriptionCalculator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCsv.kt": [
+     "SubscriptionCsv"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppIntents.kt": [
+     "AppIntents"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "FocusMemory",
+     "modalFocus",
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill",
+     "PillTone"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionDialog.kt": [
+     "SubscriptionDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsViewModel.kt": [
+     "SubscriptionRow",
+     "SubscriptionsUiState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsDimens"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType",
+     "forText"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/util/DateTimeFormats.kt": [
+     "DateTimeFormats"
+    ]
+   },
+   "module": "ui.subscriptions",
+   "package": "com.ks.tvlauncher.ui.subscriptions",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 63,
+     "name": "DIALOG_SETTLE_MS",
+     "private": true
+    },
+    {
+     "kind": "interface",
+     "line": 66,
+     "name": "Editing",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 76,
+     "name": "SubscriptionsScreen",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 202,
+     "name": "share",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 213,
+     "name": "Header",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 238,
+     "name": "StatCards",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 273,
+     "name": "nextRenewalLine",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 284,
+     "name": "StatCard",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 298,
+     "name": "W_NAME",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 299,
+     "name": "W_COST",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 300,
+     "name": "W_BILLING",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 301,
+     "name": "W_RENEWS",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 304,
+     "name": "ColumnHeaders",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 319,
+     "name": "HeaderText",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 323,
+     "name": "STATUS_WIDTH",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 326,
+     "name": "SubscriptionRowItem",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 380,
+     "name": "equivalentText",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/subscriptions/SubscriptionsViewModel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/KsApplication.kt": [
+     "KsApplication"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "SettingsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionRepository.kt": [
+     "SubscriptionRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": [
+     "SubscriptionCalculator",
+     "SubscriptionSummary"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCsv.kt": [
+     "SubscriptionCsv"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/util/MinuteTicker.kt": [
+     "minuteTicker"
+    ]
+   },
+   "module": "ui.subscriptions",
+   "package": "com.ks.tvlauncher.ui.subscriptions",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 33,
+     "name": "SubscriptionRow",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 39,
+     "name": "SubscriptionsUiState",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 52,
+     "name": "subscriptionsState",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 70,
+     "name": "SubscriptionsViewModel",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": {
+   "deps": {},
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 6,
+     "name": "KsColors",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AnimationSpeed.kt": [
+     "AnimationSpeed"
+    ]
+   },
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 13,
+     "name": "KsMotion",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 26,
+     "name": "MotionPolicy",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 40,
+     "name": "LocalMotion",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 43,
+     "name": "systemAnimationsEnabled",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": {
+   "deps": {},
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 8,
+     "name": "KsShapes",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 17,
+     "name": "KsDimens",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/SystemAccessibility.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "systemAnimationsEnabled"
+    ]
+   },
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 24,
+     "name": "SystemAccessibility",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 32,
+     "name": "HIGH_TEXT_CONTRAST",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 35,
+     "name": "readSystemAccessibility",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 49,
+     "name": "rememberSystemAccessibility",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "GlassIntensity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Motion.kt": [
+     "LocalMotion",
+     "MotionPolicy"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/SystemAccessibility.kt": [
+     "rememberSystemAccessibility"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsTypography"
+    ]
+   },
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 22,
+     "name": "VisualSettings",
+     "private": false
+    },
+    {
+     "kind": "class",
+     "line": 35,
+     "name": "GlassStyle",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 45,
+     "name": "HIGH_CONTRAST_BACKING",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 47,
+     "name": "LocalGlassStyle",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 49,
+     "name": "glassStyleFor",
+     "private": true
+    },
+    {
+     "kind": "object",
+     "line": 66,
+     "name": "KsCanvas",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 99,
+     "name": "KsColorScheme",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 110,
+     "name": "KsTheme",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": {
+   "deps": {},
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 13,
+     "name": "inter",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 26,
+     "name": "InterFamily",
+     "private": false
+    },
+    {
+     "kind": "object",
+     "line": 38,
+     "name": "KsType",
+     "private": false
+    },
+    {
+     "kind": "val",
+     "line": 70,
+     "name": "KsTypography",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 96,
+     "name": "forText",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/GreetingWidget.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Greeting.kt": [
+     "GreetingPeriod"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Shape.kt": [
+     "KsShapes"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType",
+     "forText"
+    ]
+   },
+   "module": "ui.widgets",
+   "package": "com.ks.tvlauncher.ui.widgets",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "val",
+     "line": 35,
+     "name": "NameBrush",
+     "private": true
+    },
+    {
+     "kind": "fun",
+     "line": 43,
+     "name": "GreetingWidget",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 119,
+     "name": "deviceLine",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/MemoryStorageCard.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceStatsRepository.kt": [
+     "DeviceStats"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ByteFormatter.kt": [
+     "ByteFormatter"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassCard.kt": [
+     "GlassCard"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/UsageVisuals.kt": [
+     "UsageBar"
+    ]
+   },
+   "module": "ui.widgets",
+   "package": "com.ks.tvlauncher.ui.widgets",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 32,
+     "name": "MemoryStorageCard",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 56,
+     "name": "UsageLine",
+     "private": true
+    },
+    {
+     "kind": "val",
+     "line": 80,
+     "name": "LABEL_EMS",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/MemoryStoragePanel.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/system/DeviceStatsRepository.kt": [
+     "DeviceStats"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ByteFormatter.kt": [
+     "ByteFormatter"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/FocusUtil.kt": [
+     "requestFocusSafely"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassButton.kt": [
+     "GlassButton"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassDialog.kt": [
+     "GlassDialog"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "GlassPill"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/icons/KsIcons.kt": [
+     "KsIcons"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Type.kt": [
+     "KsType"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/UsageVisuals.kt": [
+     "UsageRing",
+     "usageTag",
+     "usageTone"
+    ]
+   },
+   "module": "ui.widgets",
+   "package": "com.ks.tvlauncher.ui.widgets",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 44,
+     "name": "MemoryStoragePanel",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 117,
+     "name": "Gauge",
+     "private": true
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/widgets/UsageVisuals.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ByteFormatter.kt": [
+     "UsageLevel"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/components/GlassPill.kt": [
+     "PillTone"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Color.kt": [
+     "KsColors"
+    ]
+   },
+   "module": "ui.widgets",
+   "package": "com.ks.tvlauncher.ui.widgets",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 22,
+     "name": "usageColors",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 28,
+     "name": "usageTone",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 35,
+     "name": "usageTag",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 45,
+     "name": "UsageBar",
+     "private": false
+    },
+    {
+     "kind": "fun",
+     "line": 63,
+     "name": "UsageRing",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/util/DateTimeFormats.kt": {
+   "deps": {},
+   "module": "util",
+   "package": "com.ks.tvlauncher.util",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "object",
+     "line": 13,
+     "name": "DateTimeFormats",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/main/java/com/ks/tvlauncher/util/MinuteTicker.kt": {
+   "deps": {},
+   "module": "util",
+   "package": "com.ks.tvlauncher.util",
+   "source_set": "main",
+   "symbols": [
+    {
+     "kind": "fun",
+     "line": 22,
+     "name": "minuteTicker",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/apps/AppArtworkKeyerTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppArtwork.kt": [
+     "AppArtwork",
+     "artwork"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/AppsRepository.kt": [
+     "AppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 11,
+     "name": "AppArtworkKeyerTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/apps/PinnedAppsRepositoryTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": [
+     "PinnedAppsRepository"
+    ]
+   },
+   "module": "data.apps",
+   "package": "com.ks.tvlauncher.data.apps",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 22,
+     "name": "PinnedAppsRepositoryTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/language/AppLanguageTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/language/AppLanguage.kt": [
+     "AppLanguage"
+    ]
+   },
+   "module": "data.language",
+   "package": "com.ks.tvlauncher.data.language",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "AppLanguageTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/profile/ProfileRepositoryTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": [
+     "ProfileRepository"
+    ]
+   },
+   "module": "data.profile",
+   "package": "com.ks.tvlauncher.data.profile",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 18,
+     "name": "ProfileRepositoryTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/settings/SettingsRepositoryTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "GlassIntensity",
+     "SettingsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCity",
+     "WeatherCityMode"
+    ]
+   },
+   "module": "data.settings",
+   "package": "com.ks.tvlauncher.data.settings",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 28,
+     "name": "SettingsRepositoryTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/subscriptions/SubscriptionRepositoryTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionDataStore.kt": [
+     "SubscriptionDataStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionRepository.kt": [
+     "SubscriptionRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ]
+   },
+   "module": "data.subscriptions",
+   "package": "com.ks.tvlauncher.data.subscriptions",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 24,
+     "name": "SubscriptionRepositoryTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/updates/GitHubReleaseParsingTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateSource.kt": [
+     "GitHubUpdateSource"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 9,
+     "name": "GitHubReleaseParsingTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/updates/StoredDataCompatibilityTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/apps/PinnedAppsRepository.kt": [
+     "PinnedAppsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/profile/ProfileRepository.kt": [
+     "ProfileRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/reminders/ReminderStore.kt": [
+     "ReminderStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "GlassIntensity",
+     "SettingsRepository"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/subscriptions/SubscriptionDataStore.kt": [
+     "SubscriptionDataStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": [
+     "UpdateStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityLocator.kt": [
+     "CityLocator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityResolver.kt": [
+     "CityResolver"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCity",
+     "WeatherCityMode"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 53,
+     "name": "StoredDataCompatibilityTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/updates/UpdateCheckerTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateChecker.kt": [
+     "CheckResult",
+     "UpdateChecker"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateSource.kt": [
+     "RateLimitedException",
+     "UpdateSource"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/updates/UpdateStore.kt": [
+     "UpdateStore"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "ReleaseInfo"
+    ]
+   },
+   "module": "data.updates",
+   "package": "com.ks.tvlauncher.data.updates",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 21,
+     "name": "UpdateCheckerTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/weather/CityResolverTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/settings/SettingsRepository.kt": [
+     "LauncherSettings"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityLocator.kt": [
+     "CityLocator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityResolver.kt": [
+     "CityResolver",
+     "ResolvedCity"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity",
+     "WeatherCityMode"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 31,
+     "name": "CityResolverTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/weather/IpWhoIsLocatorTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/CityLocator.kt": [
+     "IpWhoIsLocator"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "IpWhoIsLocatorTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/weather/OpenMeteoParsingTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/OpenMeteoProvider.kt": [
+     "OpenMeteoProvider"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherProvider.kt": [
+     "CurrentWeather"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 9,
+     "name": "OpenMeteoParsingTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/data/weather/WeatherRepositoryTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherProvider.kt": [
+     "CurrentWeather",
+     "WeatherProvider"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/data/weather/WeatherRepository.kt": [
+     "WeatherRepository",
+     "WeatherState"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "WeatherCity"
+    ]
+   },
+   "module": "data.weather",
+   "package": "com.ks.tvlauncher.data.weather",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 25,
+     "name": "WeatherRepositoryTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/AnimationSpeedTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AnimationSpeed.kt": [
+     "AnimationSpeed"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "AnimationSpeedTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/AppFilterTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppFilter.kt": [
+     "AppFilter"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "AppFilterTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/AppListCodecTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppInfo.kt": [
+     "AppCategory",
+     "AppInfo"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppListCodec.kt": [
+     "AppListCodec"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "AppListCodecTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/AppUpdatesTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/AppUpdates.kt": [
+     "AppUpdates",
+     "UpdateVerdict"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 9,
+     "name": "AppUpdatesTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/ByteFormatterTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ByteFormatter.kt": [
+     "ByteFormatter",
+     "UsageLevel"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "ByteFormatterTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/DailyWorkPlanTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DailyWork.kt": [
+     "DailyWork",
+     "DailyWorkPlan"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "DailyWorkPlanTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/DeviceNamesTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/DeviceNames.kt": [
+     "DeviceNames"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "DeviceNamesTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/GreetingTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Greeting.kt": [
+     "Greeting",
+     "GreetingPeriod"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "GreetingTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/MoneyTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Money.kt": [
+     "Money"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "MoneyTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/PinnedAppsTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/PinnedApps.kt": [
+     "PinnedApps"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "PinnedAppsTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/ProfileNamesEditTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ProfileNames.kt": [
+     "ProfileNames"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 9,
+     "name": "ProfileNamesEditTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/ProfileNamesTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/ProfileNames.kt": [
+     "ProfileNames"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "ProfileNamesTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/RenewalRemindersTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/RenewalReminders.kt": [
+     "RenewalReminders"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 9,
+     "name": "RenewalRemindersTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/SubscriptionCalculatorTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCalculator.kt": [
+     "SubscriptionCalculator"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "SubscriptionCalculatorTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/SubscriptionCsvTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Subscription.kt": [
+     "BillingCycle",
+     "Subscription"
+    ],
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/SubscriptionCsv.kt": [
+     "SubscriptionCsv"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 8,
+     "name": "SubscriptionCsvTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/TvInputsTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/TvInputs.kt": [
+     "InputConnection",
+     "InputKind",
+     "TvInputSource",
+     "TvInputs"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "TvInputsTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/WallpapersTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Wallpapers.kt": [
+     "WallpaperDim",
+     "WallpaperImage",
+     "WallpaperMode",
+     "Wallpapers"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "WallpapersTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/domain/WeatherCodesTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/domain/Weather.kt": [
+     "TemperatureUnit",
+     "WeatherCity",
+     "WeatherCodes",
+     "WeatherGroup"
+    ]
+   },
+   "module": "domain",
+   "package": "com.ks.tvlauncher.domain",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 6,
+     "name": "WeatherCodesTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/ui/apps/AppMenuFocusTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/apps/AppMenuFocus.kt": [
+     "AppMenuButton",
+     "AppMenuFocus"
+    ]
+   },
+   "module": "ui.apps",
+   "package": "com.ks.tvlauncher.ui.apps",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "AppMenuFocusTest",
+     "private": false
+    }
+   ]
+  },
+  "tv/google-tv/src/test/java/com/ks/tvlauncher/ui/theme/KsCanvasTest.kt": {
+   "deps": {
+    "tv/google-tv/src/main/java/com/ks/tvlauncher/ui/theme/Theme.kt": [
+     "KsCanvas"
+    ]
+   },
+   "module": "ui.theme",
+   "package": "com.ks.tvlauncher.ui.theme",
+   "source_set": "test",
+   "symbols": [
+    {
+     "kind": "class",
+     "line": 7,
+     "name": "KsCanvasTest",
+     "private": false
+    }
+   ]
+  }
+ },
+ "generated_by": "scripts/kb.py build",
+ "source_hash": "4ddb640c5d69067169d363e0ee3d4c1ec68fd4ff",
+ "version": 1
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Interface text lives in src/main/lang (en.json, hi.json); the build turns it into
+     values/lang_strings.xml and values-hi/lang_strings.xml (specs/languages.md). Only text that
+     is never translated stays here. -->
+<resources>
+    <string name="brand_badge" translatable="false">KS</string>
+</resources>

@@ -12,7 +12,8 @@ plugins {
 // the fallbacks. The release workflow passes -P values derived from the tag. CI must check out
 // with `fetch-depth: 0` so rev-list and describe see the full history.
 fun git(vararg args: String): String? = runCatching {
-    providers.exec { commandLine("git", *args) }
+    // Without a tag yet, `git describe` fails; that must give the fallback, not stop the build.
+    providers.exec { commandLine("git", *args); isIgnoreExitValue = true }
         .standardOutput.asText.get().trim()
         .ifEmpty { null }
 }.getOrNull()

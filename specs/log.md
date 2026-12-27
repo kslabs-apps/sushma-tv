@@ -1,3 +1,6 @@
+# 2026-12-27
+
+* **Creation**: `.github/workflows/ci.yml`: suite checks and unit tests for every pull request, with `ci-pass` as the one check that `main` requires, so releases need no click at GitHub. A repository without a tag builds again (the version falls back to `0.1.0-dev`).
 # 2026-11-27
 
 * **Update**: `ks-utility` moved to `v0.18.4` by hand: the first automatic bump failed on CI when the Kotlin plugin download failed twice (issue #1); the same build passes locally and on every TV-size emulator.
